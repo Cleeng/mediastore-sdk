@@ -146,7 +146,7 @@
   "pnpm": {
     "overrides": {
       "esbuild": "^0.25.0",
-      "postcss": "^8.4.31"
+      "postcss": "^8.5.23"
     },
     "onlyBuiltDependencies": [
       "@swc/core",
